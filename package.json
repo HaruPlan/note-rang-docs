@@ -1,0 +1,17 @@
+{
+  "name": "note-rang-docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "노트랑 / Note Rang 공식 문서 사이트",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "gen": "node scripts/gen-plugin-reference.mjs",
+    "sync": "node scripts/sync-upstream.mjs && node scripts/gen-plugin-reference.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

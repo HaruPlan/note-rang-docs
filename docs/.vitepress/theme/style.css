@@ -1,0 +1,63 @@
+/**
+ * 노트랑 문서 테마 오버라이드
+ * - 브랜드 색: #449300 (앱 README 배지 초록)
+ * - 한국어 본문에 맞는 글꼴 스택
+ */
+
+:root {
+  /* 본문 / UI 글꼴 */
+  --vp-font-family-base:
+    'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, 'Segoe UI',
+    'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Roboto, sans-serif;
+
+  /* 코드 글꼴 */
+  --vp-font-family-mono:
+    'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'D2Coding', ui-monospace, monospace;
+
+  /* 브랜드 색 */
+  --vp-c-brand-1: #449300;
+  --vp-c-brand-2: #56b300;
+  --vp-c-brand-3: #6cc41a;
+  --vp-c-brand-soft: rgba(68, 147, 0, 0.14);
+
+  /* 기본 테마가 참조하는 별칭 */
+  --vp-c-default-soft: var(--vp-c-gray-soft);
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+}
+
+.dark {
+  /* 어두운 배경에서는 한 단계 밝게 */
+  --vp-c-brand-1: #7ac943;
+  --vp-c-brand-2: #63b52c;
+  --vp-c-brand-3: #4d9c14;
+  --vp-c-brand-soft: rgba(122, 201, 67, 0.16);
+}
+
+/* 홈 히어로 그라데이션 */
+:root {
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #449300 30%, #8ed14a);
+
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #449300 40%, #8ed14a 60%);
+  --vp-home-hero-image-filter: blur(44px);
+}
+
+/* 버튼 */
+:root {
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: var(--vp-c-brand-3);
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-active-border: transparent;
+}
+
+/* 한글 본문 가독성 */
+.vp-doc p,
+.vp-doc li {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
